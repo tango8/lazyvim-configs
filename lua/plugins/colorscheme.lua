@@ -23,7 +23,7 @@ return {
 			-- "tokyonight", "nord", "gruvbox", "catppuccin", "kanagawa",
 			-- "rose-pine", "nightfox", "onedark", "dracula", "vague"
 			-- "bamboo", "kanso", "vinyl",
-			colorscheme = "tokyonight",
+			colorscheme = "gruvbox",
 			-- The bckground is taken away by script to allow transparancy
 		},
 	},

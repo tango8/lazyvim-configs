@@ -2,6 +2,7 @@ return {
 	"folke/snacks.nvim",
 	opts = {
 		dashboard = {
+			enabled = vim.env.KITTY_SCROLLBACK_NVIM ~= "true",
 			preset = {
 				header = [[
                     ▒░▒▒░░                   
